@@ -2,7 +2,7 @@
 
 A responsive landing page for a family cleaning app that turns household chores into a cooperative quest. The showcase presents the product through pixel-art characters, motion, and a clear walkthrough of the family experience.
 
-**[Play the live Tidy Titans demo](https://tidytitans.193.124.35.77.sslip.io/)** — a fresh interactive version with a separate session for each visitor. Use fictional names and emails.
+**[Play the live Tidy Titans demo](https://www.tidytitans.ru/)** — a fresh interactive version with a separate session for each visitor. Use fictional names and emails.
 
 ## What this repository demonstrates
 
